@@ -4,7 +4,17 @@
 
 ## 安装
 
-使用有权访问此私有仓库的 GitHub 账号。安装时保留整个 Skill 目录，书写规则、保护名录和抽页脚本都通过相对路径引用。
+### 让 Codex 安装
+
+在 Codex 对话中复制并发送这段提示语。
+
+```text
+帮我安装 https://github.com/bluemagpie-ice/bird-preview-skill 仓库里的 bird-watching-preview Skill。Skill 位于仓库根目录，请完整安装到我的 Codex 用户技能目录。
+```
+
+### 手动安装
+
+安装时保留整个 Skill 目录，工作流、保护名录和抽页脚本都通过相对路径引用。
 
 在 PowerShell 中运行以下命令，将 Skill 安装到当前用户的 Codex 技能目录。
 
