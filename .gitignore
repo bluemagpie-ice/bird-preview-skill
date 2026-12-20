@@ -1,0 +1,27 @@
+# Generated deliverables and task-specific test artifacts
+/生成文件/
+/.test-run/
+
+# Optional local data directories; keep personal data outside the skill package
+/.bird-watching-data/
+/personal-data/
+
+# Personal memory records defined in references/personal-memory.md
+# Basename patterns also cover a custom data directory inside this checkout
+preferences.json
+birds.jsonl
+learning.json
+history.jsonl
+
+# Local dependencies and Python bytecode
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Office lock files and operating-system metadata
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

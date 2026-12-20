@@ -1,0 +1,5 @@
+interface:
+  display_name: "观鸟预习"
+  short_description: "按需生成观鸟 Excel 清单或 Word 预习稿，支持先 Excel 后决定"
+  default_prompt: "使用 $bird-watching-preview 根据我的目标地点鸟种记录和已观鸟种生成预习资料，先询问输出格式，并展示默认保存目录供我选择。"
+
